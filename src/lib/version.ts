@@ -14,9 +14,9 @@ export const APP_TAGLINE =
   "Pusat Perizinan Terlengkap & Terpercaya — Sertifikasi & Akreditasi PPIU & PIHK No. 1 di Indonesia";
 
 /** Versi berjalan — tanpa prefiks "v" (SemVer murni). */
-export const APP_VERSION = "3.0.0";
+export const APP_VERSION = "3.1.0";
 /** Nama rilis berjalan. */
-export const RELEASE_NAME = "Argolink Rebrand";
+export const RELEASE_NAME = "Flagship Trio";
 /** Tanggal rilis berjalan (WIB — Asia/Jakarta). */
 export const RELEASE_DATE = "2026-11-29";
 /** Channel rilis: stable | beta | alpha. */
@@ -42,6 +42,18 @@ export interface ReleaseEntry {
  * Riwayat rilis era Argolink — urut TERBARU lebih dulu.
  */
 export const RELEASES: ReleaseEntry[] = [
+  {
+    version: "3.1.0",
+    date: "2026-11-29",
+    type: "minor",
+    name: "Flagship Trio",
+    taskId: "T-FLAGSHIP-1",
+    highlights: [
+      "3 halaman produk unggulan full-SEO: IATA GoLite, Sertifikasi PPIU, Sertifikasi PIHK — JSON-LD Service+Offer+FAQPage, tabel perbandingan, 7 FAQ, alur proses, syarat, cross-sell trio",
+      "Kebijakan harga v3.1.0: jasa inti = harga publik pasar + 5% \u2192 Rp 13,65jt / 15,75jt / 26,25jt; angka legacy (13/15,6/19,5) dikonsolidasi di katalog, guru-prompt, blog, chat & landing",
+      "3 paket checkout baru + trio band di beranda + sitemap priority 1.0 + WORKLOG.md & README tersinkron ke version.ts",
+    ],
+  },
   {
     version: "3.0.0",
     date: "2026-11-29",

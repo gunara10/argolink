@@ -67,7 +67,7 @@ export function TrioView({ trio }: { trio: TrioComparison }) {
           <Link href="/bandingkan" className="flex items-center gap-2.5" aria-label="Kembali ke daftar perbandingan">
             <img src="/logo-icon.png" alt="Logo Argolink" className="h-8 w-8" />
             <span className="font-bold text-[15px] tracking-tight">
-              Arofa<span className="text-primary">hajj</span>
+              Argo<span className="text-primary">link</span>
               
             </span>
             <span className="text-sm text-muted-foreground hidden sm:inline">/ Perbandingan</span>

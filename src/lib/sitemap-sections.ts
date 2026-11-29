@@ -162,6 +162,10 @@ function buildStaticPages(): SitemapEntry[] {
     entry("/kbli", "daily", 0.95),
     // Halaman CTA resmi (tujuan funnel sitewide — setiap CTA punya halaman asli)
     entry("/konsultasi", "weekly", 0.95),
+    // TRIO PRODUK UNGGULAN v3.1.0 (IATA GoLite · PPIU · PIHK) — prioritas tertinggi
+    entry("/layanan/iata-golite", "weekly", 1.0),
+    entry("/layanan/sertifikasi-ppiu", "weekly", 1.0),
+    entry("/layanan/sertifikasi-pihk", "weekly", 1.0),
     entry("/cek-izin", "monthly", 0.9),
     entry("/kalkulator", "monthly", 0.9),
     entry("/panduan", "weekly", 0.9),

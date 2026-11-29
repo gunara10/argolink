@@ -522,7 +522,7 @@ export function Footer() {
             <a href="/#beranda" className="flex items-center gap-2.5">
               <img src="/logo-icon.png" alt="Logo Argolink" className="h-10 w-10" />
               <span className="font-bold text-lg text-foreground">
-                Arofa<span className="text-gold">hajj</span>
+                Argo<span className="text-gold">link</span>
                 <span className="text-gold">.com</span>
               </span>
             </a>

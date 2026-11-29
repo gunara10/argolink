@@ -91,7 +91,7 @@ export default function GlosariumIndexPage() {
           >
             <img src="/logo-icon.png" alt="Logo Argolink" className="h-8 w-8" />
             <span className="text-[15px] font-bold tracking-tight">
-              Arofa<span className="text-primary">hajj</span>
+              Argo<span className="text-primary">link</span>
               
             </span>
             <span className="hidden text-sm text-muted-foreground sm:inline">

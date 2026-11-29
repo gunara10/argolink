@@ -1,113 +1,254 @@
 <div align="center">
 
-<img src="public/logo.svg" width="180" alt="Argolink — PT Arofah Global Sistem Link"/>
+<!-- HEADER ANIMASI -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=gradient:0E7A55,0A3D2E,E8B942&section=header&text=Argolink&fontSize=72&fontColor=ffffff&fontAlignY=32&desc=Pusat%20Perizinan%20Terlengkap%20%26%20Terpercaya%20%E2%80%94%20PPIU%20%26%20PIHK%20No.%201&descSize=17&descAlignY=55&descColor=E8B942&animation=two_auroras" width="100%" alt="Argolink banner"/>
 
-# Argolink
+<!-- TYPING TAGLINE ANIMASI -->
+<a href="https://argolink.com">
+<img src="https://readme-typing-svg.demolab.com?font=Plus+Jakarta+Sans:wght@600;800&size=22&duration=2800&pause=1000&color=E8B942&center=true&vCenter=true&multiline=false&lines=%F0%9F%94%97+Argolink+PT+Arofah+Global+Sistem+Link;Y%F0%9D%97%A2%F0%9D%97%B2+%F0%9D%97%A5%F0%9D%97%B6%F0%9D%97%B1%F0%9D%97%B8+IATA+GoLite+%C2%B7+Sertifikasi+PPIU+%C2%B7+Sertifikasi+PIHK;1.500+layanan+%C2%B7+38+provinsi+%C2%B7+514+kabupaten%2Fkota+%C2%B7+30+bahasa;ARGO+AI+24%2F7+%C2%B7+Garansi+100%25+Uang+Kembali" width="760" alt="Argolink typing tagline"/>
+</a>
 
-### Pusat Perizinan Terlengkap & Terpercaya
-### Pusat Sertifikasi & Akreditasi PPIU & PIHK Terbaik di Indonesia No. 1
+### 🚀 Platform Perizinan, Sertifikasi & Akreditasi Travel Ibadah — **v3.1.0 "Flagship Trio"**
 
-**PT Arofah Global Sistem Link** · Kota Tasikmalaya, Jawa Barat · Indonesia
+**BADGE AKTIF (sinkron `src/lib/version.ts`)**
+[![Version](https://img.shields.io/badge/version-3.1.0-0E7A55?style=for-the-badge&labelColor=0A3D2E)](WORKLOG.md)
+[![Release](https://img.shields.io/badge/release-Flagship%20Trio-E8B942?style=for-the-badge&labelColor=0A3D2E)](WORKLOG.md)
+[![Next.js 16](https://img.shields.io/badge/Next.js-16-black?style=for-the-badge&logo=nextdotjs)](https://nextjs.org)
+[![TypeScript 5.9](https://img.shields.io/badge/TypeScript-5.9_strict-3178C6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org)
+[![Prisma 8](https://img.shields.io/badge/Prisma-8_contract--first-2D3748?style=for-the-badge&logo=prisma)](https://www.prisma.io)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org)
 
-<p>
-  <a href="https://argolink.com">🌐 Situs Live</a> ·
-  <a href="https://github.com/gunaracorp/argolink">💻 Repository</a> ·
-  <a href="#-menjalankan-lokal">🚀 Menjalankan Lokal</a> ·
-  <a href="#-struktur">🗺️ Struktur</a>
-</p>
+[![Build](https://img.shields.io/badge/build-%E2%9C%85%20hijau-10B981?style=flat-square)](#-verifikasi)
+[![Standalone](https://img.shields.io/badge/output-standalone_bundle-0E7A55?style=flat-square)](#-build-produksi)
+[![i18n](https://img.shields.io/badge/bahasa-30-7C3AED?style=flat-square)](src/lib/i18n)
+[![License](https://img.shields.io/badge/license-proprietary-grey?style=flat-square)](#-lisensi)
 
-<img src="https://img.shields.io/badge/Next.js-16-black?style=flat-square&logo=nextdotjs" alt="Next.js 16"/>
-<img src="https://img.shields.io/badge/React-19-black?style=flat-square&logo=react" alt="React 19"/>
-<img src="https://img.shields.io/badge/TypeScript-5.9-3178c6?style=flat-square&logo=typescript" alt="TypeScript 5.9"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-4-06b6d4?style=flat-square&logo=tailwindcss" alt="Tailwind CSS 4"/>
-<img src="https://img.shields.io/badge/Prisma-8_contract_first-2d3748?style=flat-square&logo=prisma" alt="Prisma 8"/>
-<img src="https://img.shields.io/badge/PostgreSQL-16-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+**NAVIGASI README** ·
+<a href="#%EF%B8%8F-trio-produk-unggulan-v310">🥇 Trio Unggulan</a> ·
+<a href="#%EF%B8%8F-arsitektur">🗺️ Arsitektur</a> ·
+<a href="#%EF%B8%8F-menjalankan-lokal">🚀 Quickstart</a> ·
+<a href="#%EF%B8%8F-argolink-versioning">📀 Versioning</a> ·
+<a href="#%EF%B8%8F-worklog">📔 WORKLOG</a>
 
 </div>
 
 ---
 
-## ✨ Tentang
+## ⚡ Sekali Pandang
 
-**Argolink** adalah satu pintu digital untuk seluruh layanan **PT Arofah Global Sistem Link** — kantor pusat di Kota Tasikmalaya (NIB 2503250053856, KBLI 79121), melayani **38 provinsi & 514 kabupaten/kota** di seluruh Indonesia.
+> **Argolink** = satu pintu digital **PT Arofah Global Sistem Link** (NIB 2503250053856 · KBLI 79121 · Kantor Pusat Kota Tasikmalaya) — melayani **38 provinsi & 514 kabupaten/kota** dengan **1.500 layanan pesan-antar**, checkout escrow, CMS blog, panel admin operasional, dan konsultan AI **ARGO** 24/7 dalam **30 bahasa** — di atas palet *"Zamrud & Emas Editorial"*.
 
-| Pilar | Isi Layanan | Permukaan Produk |
-| --- | --- | --- |
-| 🏛️ **Perizinan & Sertifikasi** | 1.500 layanan pesan-antar (NIB, pendirian PT/CV/PMA, sertifikasi halal, BPOM, PBG/SLF, AMDAL, RKAB), langganan KepatuhanPRO, cek izin berbasis AI | `/katalog`, `/kepatuhan-pro`, `/cek-izin`, `/kbli` |
-| 🕋 **Travel Ibadah (PPIU & PIHK)** | Pusat sertifikasi & akreditasi PPIU/PIHK, pendampingan perizinan travel umrah-haji, kanal resmi, glosarium, kalender kepatuhan | `/kanal-resmi`, `/glosarium`, `/kalender-kepatuhan` |
-| 🤖 **Asisten AI — ARGO** | Konsultasi perizinan 24/7, cek dokumen, license checker, kalkulator biaya & pajak, roadmap 12 bulan | `/api/chat`, `/cek-dokumen`, `/kalkulator` |
-
-Ditenagai **ARGO AI** (konsultasi & cek dokumen), 5 alat bantu AI, checkout dengan escrow, CMS blog, dan panel admin operasional — tersedia dalam **30 bahasa** dengan dark mode penuh dan palet **"Zamrud & Emas Editorial"**.
-
-## 📊 Angka Kunci
-
-| Metrik | Nilai | Metrik | Nilai |
+| KPI | Nilai | KPI | Nilai |
 | --- | --- | --- | --- |
-| Layanan pesan-antar | **1.500** | Halaman terindeks | **11.873** |
-| Provinsi tercakup | **38** | Kabupaten/kota | **514** |
-| Bahasa antarmuka | **30** | Alat bantu AI | **5** |
-| Model database | **15** | Sitemap section | **15** |
+| 🛒 Layanan pesan-antar | **1.500** | 🌏 Provinsi / kab-kota | **38 / 514** |
+| 🌐 Halaman terindeks | **11.873** | 🗣️ Bahasa antarmuka | **30** |
+| 🤖 Alat bantu AI | **5** | 🗄️ Model database | **15** |
+| 🧭 Sitemap section | **15** | 💳 Checkout | **Escrow + Midtrans/Tripay** |
 
-## 🧰 Teknologi
+---
 
-- **Next.js 16** (App Router, standalone output, React Server Components)
-- **TypeScript 5.9** strict — seluruh `src/` ber-TypeScript penuh (nol PHP / HTML statis)
-- **Tailwind CSS 4** + shadcn/ui (Radix) — palet token `Zamrud & Emas`
-- **Prisma 8 contract-first** + **PostgreSQL** (runtime `@prisma/orm-postgres`)
-- **framer-motion**, **recharts**, **lucide-react**, MDX editor untuk CMS
-- **z-ai-web-dev-sdk** untuk konsultan AI ARGO (backend-only)
+## 🥇 Trio Produk Unggulan (v3.1.0)
+
+> Angka di bawah **sinkron dengan `src/lib/flagship.ts` & `src/lib/pricing.ts`** —
+> jasa konsultan inti; biaya resmi negara/lembaga selalu ditagih terpisah.
+
+| | Produk | Harga Jasa | Timeline | Otoritas | Halaman |
+| --- | --- | --- | --- | --- | --- |
+| 🥇 | **IATA GoLite** — akreditasi agen tiket internasional, tanpa bank guarantee besar | **Rp 13,65 jt** | 45–90 hari | IATA Area Office Singapura | [`/layanan/iata-golite`](src/app/layanan/iata-golite/page.tsx) |
+| 🥈 | **Sertifikasi PPIU** — izin umrah Kemenag hulu-hilir (KBLI 79122 · SISKOPATUH) | **Rp 15,75 jt** | 90–120 hari | Kemenag RI | [`/layanan/sertifikasi-ppiu`](src/app/layanan/sertifikasi-ppiu/page.tsx) |
+| 🥉 | **Sertifikasi PIHK** — izin haji khusus / haji plus (Ditjen PHU · uji kelayakan) | **Rp 26,25 jt** | 120–150 hari | Kemenag Ditjen PHU | [`/layanan/sertifikasi-pihk`](src/app/layanan/sertifikasi-pihk/page.tsx) |
+
+**Bundel penuh yang tersedia:** 🛒 `bpw` Rp 455 rb · `GO UMRAH` Rp 45 jt · `GO HAJI PLUS` Rp 80 jt —
+semua bisa dipesan langsung di `/checkout?paket=…` dengan harga yang **tidak pernah dikirim dari client**.
+
+<div align="center">
+
+```mermaid
+flowchart LR
+    A[🧾 Klien] -->|konsultasi| B[🤖 ARGO AI<br/>24/7]
+    A -->|pesan langsung| C[🛒 Checkout<br/>escrow]
+    B --> D[📦 Flagship Trio<br/>IATA · PPIU · PIHK]
+    C --> D
+    D --> E[🏛️ Otoritas<br/>IATA · Kemenag · OSS]
+    E --> F[✅ Izin Terbit<br/>garansi 100%]
+    F --> G[🛡️ KepatuhanPRO<br/>langganan MRR]
+    style D fill:0E7A55,color:#fff
+    style A fill:E8B942,color:#10231C
+    style F fill:10B981,color:#fff
+```
+
+</div>
+
+---
+
+## 🧩 Fitur Lengkap
+
+<details open>
+<summary><b>🛍️ Komersial (klik untuk melipat)</b></summary>
+
+- **1.500 layanan pesan-antar** — katalog 500 + Premium v2 (PP-XXX) + Pro v3 (PP3-XXX), KBLI 2000+, glosarium 200+, biaya & syarat per layanan
+- **Checkout escrow** — harga terkunci di server (`pricing.ts`), order `INV-YYYYMMDD-XXXXXX`, webhook Midtrans & Tripay, demo mode untuk pengujian
+- **KepatuhanPRO** — langganan bulanan kepatuhan (alarm LKPM, pajak, izin) + kalender kepatuhan
+- **Kalkulator** — biaya perizinan & pajak, cek izin AI, cek dokumen, license checker, roadmap 12 bulan AI
+- **Cakupan nasional** — 38 hub provinsi + 516 hub kabupaten/kota + matriks layanan×industri
+</details>
+
+<details open>
+<summary><b>🤖 AI & Otomasi</b></summary>
+
+- **ARGO AI** — konsultan perizinan 24/7 (persona konsultan publik + mode GURU) dengan `PRICE_TABLE` resmi yang tersinkron kebijakan harga v3.1.0
+- **Guru prompt** — modul pelatihan PPIU · PIHK · BPW · IATA untuk briefing klien
+- **SEO mesin** — sitemap 15 seksi + IndexNow auto-ping + feed RSS + JSON-LD di hampir semua halaman + `llms.txt` untuk AI crawler
+- **CMS Studio** — blog & halaman mandiri ala WordPress (MDX editor), tema situs 5 varian via CSS variables
+</details>
+
+<details open>
+<summary><b>🛡️ Keunggulan Teknis</b></summary>
+
+- **Next.js 16 App Router** + React 19 — standalone output siap Hostinger/VPS/Docker
+- **TypeScript strict** penuh — nol PHP / HTML statis di seluruh repo
+- **Prisma 8 contract-first** (`contract.prisma` → `contract.json` → verify) + PostgreSQL
+- **i18n 30 bahasa** client-side + dark mode + `next/font` (Playfair Display · Plus Jakarta Sans)
+- **Praktik rilis** — SemVer 1 task = 1 versi, WORKLOG + README sinkron tiap update
+</details>
+
+---
+
+## 🗺️ Arsitektur
+
+```
+argolink/
+├── src/
+│   ├── app/                 # App Router — 60+ route + 12k halaman SEO
+│   │   ├── layanan/         #   ← termasuk TRIO UNGGULAN (iata-golite, ppiu, pihk)
+│   │   ├── katalog/ biaya/ syarat/ kbli/ glosarium/ bandingkan/ industri/
+│   │   ├── admin/ checkout/ konsultasi/ kepatuhan-pro/ wilayah/
+│   │   └── api/             # admin, payment (escrow), chat ARGO, cron, sitemap
+│   ├── components/          # landing · admin · catalog · seo · motion · ui(shadcn)
+│   ├── lib/                 # 🧠 SSOT: site.ts · version.ts · flagship.ts · pricing.ts
+│   │   ├── flagship.ts      #   konten trio unggulan (v3.1.0)
+│   │   ├── pricing.ts       #   harga checkout (anti-manipulasi, server-only)
+│   │   └── i18n/            #   30 bahasa
+│   ├── prisma/contract.prisma   # Prisma 8 contract-first
+│   └── data/                # dataset layanan
+├── scripts/                 # ensure-pg.sh · verify-prisma-contract.mjs · postbuild.mjs
+├── WORKLOG.md               # 📔 riwayat kerja — WAJIB update tiap rilis
+└── prisma.config.ts
+```
+
+**Alur data harga** (anti-manipulasi):
+
+```mermaid
+flowchart TD
+    F[flagship.ts<br/>konten & harga tampil] --> P[pricing.ts<br/>sumber harga checkout]
+    P --> API[API route<br/>validasi server]
+    API --> DB[(PostgreSQL<br/>tabel Order)]
+    P -.->|sinkron| G[guru-prompt.ts<br/>ARGO AI PRICE_TABLE]
+    V[version.ts<br/>APP_VERSION] -.-> R[README badge<br/>WORKLOG entry]
+```
+
+---
 
 ## 🚀 Menjalankan Lokal
 
-Prasyarat: **Node.js ≥ 22.18**, npm, dan PostgreSQL (lokal atau cloud).
+Prasyarat: **Node.js ≥ 22.18**, npm, PostgreSQL (lokal/cloud/sandbox embedded).
 
 ```bash
-npm install                 # postinstall otomatis menjalankan prisma contract emit
+npm install                 # postinstall otomatis: prisma contract emit
 cp .env.example .env        # isi DATABASE_URL (PostgreSQL) + NEXT_PUBLIC_SITE_URL
-npm run db:init             # inisialisasi skema (Prisma 8 contract-first)
+npm run db:init             # inisialisasi skema Prisma 8 (contract-first)
 npm run db:sign
 npm run dev                 # http://localhost:3000
 ```
 
-> Di sandbox/solo dev, `predev` otomatis menjalankan `scripts/ensure-pg.sh` yang menyiapkan **embedded PostgreSQL** di `127.0.0.1:5432` beserta `.env` lokal — aman dijalankan berulang.
+> 💡 `predev` menjalankan `scripts/ensure-pg.sh` — menyiapkan **embedded PostgreSQL**
+> + `.env` lokal secara idempoten. Aman dijalankan berulang.
 
-### Build produksi
+### Build Produksi
 
 ```bash
-npm run build               # prisma contract emit → verify → next build --webpack → postbuild
+npm run build               # contract emit → verify → next build --webpack → postbuild
 npm run start               # node .next/standalone/server.js
+BUILD_SLUG_LIMIT=400 npm run build   # opsional CI berdisk terbatas (default: full)
 ```
 
-Output produksi berbentuk **standalone bundle** siap deploy ke Hostinger/VPS/Docker.
+<div align="center">
 
-## 🗺️ Struktur
+**✅ STATUS VERIFIKASI v3.1.0** — TypeScript ✅ · Prerender ✅ · Standalone ✅ ·
+Smoke test `/layanan/iata-golite` `/sertifikasi-ppiu` `/sertifikasi-pihk` → **200 OK**
 
+</div>
+
+---
+
+## 📀 Argolink Versioning
+
+Sistem rilis Argolink meniru disiplin aplikasi profesional — **setiap update
+mengubah versi, WORKLOG, dan README sekaligus**:
+
+| Rilis | Nama | Tanggal | Sorotan |
+| --- | --- | --- | --- |
+| **3.1.0** | 🥇 **Flagship Trio** | 2026-11-29 | 3 halaman unggulan full-SEO (IATA GoLite · PPIU · PIHK), kebijakan harga +5%, 3 paket checkout, trio beranda, konsolidasi angka legacy, fix 26 wordmark JSX |
+| 3.0.0 | 🔁 Argolink Rebrand | 2026-11-29 | Rebrand total brand lama → Argolink, pembersihan 539→359 file, identitas zamrud-emas, ARGO AI, BUILD_SLUG_LIMIT |
+
+**Aturan** (SemVer): `MAJOR` = perombakan arah produk · `MINOR` = fitur baru ·
+`PATCH` = bug fix — **1 task = 1 versi = 1 entri WORKLOG = 1 entri RELEASES**.
+Sumber kebenaran: [`src/lib/version.ts`](src/lib/version.ts) (dibaca footer,
+JSON-LD & [`/api/version`](src/app/api/version/route.ts)) — dilarang hardcode
+nomor versi di tempat lain.
+
+```bash
+# /api/version — output live:
+{"success":true,"product":{"name":"Argolink","domain":"argolink.com",...},
+ "version":{"current":"3.1.0","label":"v3.1.0 — Flagship Trio",...}}
 ```
-├── src/
-│   ├── app/              # App Router — 60+ route (landing, katalog, admin, API)
-│   ├── components/       # UI: landing, admin, catalog, seo, motion, ui (shadcn)
-│   ├── lib/              # Otak platform: site.ts (SSOT brand), db, catalog, i18n, payment, seo
-│   ├── prisma/           # contract.prisma (Prisma 8 contract-first)
-│   └── data/             # Data layanan (layanan-500.json)
-├── scripts/              # ensure-pg.sh · verify-prisma-contract.mjs · postbuild.mjs
-├── public/               # Logo, OG image, manifest, robots, llms.txt
-└── prisma.config.ts      # Validasi DATABASE_URL sebelum build/migrasi
+
+---
+
+## 📔 WORKLOG
+
+Riwayat kerja teknis lengkap (keputusan, file berubah, fix, verifikasi):
+**[`WORKLOG.md`](WORKLOG.md)** — entry terbaru selalu di atas. Bila Anda
+mengembangkan repo ini, ikuti konvensinya:
+
+```bash
+# Checklist rilis baru
+# 1. Kerjakan task                  → edit kode
+# 2. Naikkan versi                  → src/lib/version.ts + package.json
+# 3. Tambah entri RELEASES          → src/lib/version.ts (urut terbaru)
+# 4. Tulis entry WORKLOG.md         → format v3.Y.Z
+# 5. Sinkronkan README              → badge versi, tabel rilis, angka
+# 6. Build + smoke test             → npm run build & curl halaman baru
+# 7. Commit "v3.Y.Z — nama rilis"   → git tag vX.Y.Z
 ```
+
+---
 
 ## 🎨 Identitas Brand
 
 | Elemen | Nilai |
 | --- | --- |
-| Nama brand | **Argolink** |
-| Entitas legal | PT Arofah Global Sistem Link (NIB 2503250053856 · KBLI 79121) |
-| Positioning | Pusat Perizinan Terlengkap & Terpercaya — Pusat Sertifikasi & Akreditasi PPIU & PIHK No. 1 Indonesia |
-| Domain | `argolink.com` (canonical, HTTPS, tanpa www) |
-| Palet | Zamrud & Emas — primary `oklch(0.45 0.085 168)`, gold `oklch(0.50 0.105 70)` |
-| Tipografi | Playfair Display (display) · Plus Jakarta Sans (body) · Geist Mono (angka) |
-| Asisten AI | **ARGO AI** — konsultan perizinan 24/7 |
+| 🏷️ Brand | **Argolink** |
+| 🏛️ Entitas | PT Arofah Global Sistem Link · NIB 2503250053856 · KBLI 79121 |
+| 📍 NAP | Andalusia Garden Cluster Granada No.11, Mangkubumi, Kota Tasikmalaya 46181 · WA 0812-2234-5856 · halo@argolink.com |
+| 🎯 Positioning | Pusat Perizinan Terlengkap & Terpercaya — Pusat Sertifikasi & Akreditasi PPIU & PIHK No. 1 Indonesia |
+| 🌐 Domain | `argolink.com` (canonical HTTPS) |
+| 🎨 Palet | *Zamrud & Emas Editorial* — primary `oklch(0.45 0.085 168)` · gold `oklch(0.50 0.105 70)` |
+| ✒️ Tipografi | Playfair Display (display) · Plus Jakarta Sans (body) · Geist Mono (angka) |
+| 🤖 Asisten AI | **ARGO** — konsultan perizinan 24/7 |
 
-SSOT seluruh identitas (URL, NAP, metrik trust, dokumen legal) ada di [`src/lib/site.ts`](src/lib/site.ts); versi aplikasi di [`src/lib/version.ts`](src/lib/version.ts).
+---
 
-## 📄 Lisensi
+<div align="center">
 
-Proprietary — © 2026 PT Arofah Global Sistem Link. All rights reserved.
+<!-- FOOTER ANIMASI -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=gradient:E8B942,0A3D2E,0E7A55&section=footer&text=Argolink%20%E2%80%94%20Urus%20Izin%2C%20Tinggal%20Berangkat&fontSize=26&fontColor=0A3D2E&animation=fadeIn" width="100%" alt="Argolink footer"/>
+
+**© 2026 PT Arofah Global Sistem Link — All rights reserved.**
+
+🌐 [argolink.com](https://argolink.com) · 💬 [WhatsApp 0812-2234-5856](https://wa.me/6281222345856) ·
+💻 [gunaracorp/argolink](https://github.com/gunaracorp/argolink)
+
+<img src="https://img.shields.io/badge/built%20with-%E2%9D%A4%EF%B8%8F%20di%20Tasikmalaya-0E7A55?style=flat-square" alt="built with love"/>
+
+</div>

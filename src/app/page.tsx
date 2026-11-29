@@ -25,6 +25,7 @@ import { FinalCta } from "@/components/landing/final-cta";
 import { Footer } from "@/components/landing/footer";
 import { ChatWidgetLazy } from "@/components/landing/chat-widget-lazy";
 import { CatalogTeaser } from "@/components/landing/catalog-teaser";
+import { FlagshipTrio } from "@/components/landing/flagship-trio";
 import { FAQS } from "@/lib/landing-data";
 import { SITE_URL } from "@/lib/site";
 
@@ -64,6 +65,7 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <StatsBar />
+        <FlagshipTrio />
         <GovernmentChannels />
         <Services />
         <TaxServices />

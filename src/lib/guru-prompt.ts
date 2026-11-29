@@ -25,9 +25,9 @@ PT AROFAH GLOBAL SISTEM LINK
 export const PRICE_TABLE = `
 HARGA RESMI PRODUK ANDALAN (jasa konsultan; biaya resmi negara/lembaga terpisah & transparan):
 1. SERTIFIKASI BPW (Biro Perjalanan Wisata, KBLI 79121): Rp 455rb · 1-2 hari kerja · NIB + sertifikat standar.
-2. SERTIFIKASI PPIU (KBLI 79122 · PMHU 2/2026): izin inti mulai Rp 15,6jt; paket penuh GO UMRAH Rp 45jt · 30-45 hari (PT + NIB + SIPU/SPPU + SIMPONI + rekening kolektif jamaah).
-3. SERTIFIKASI PIHK (Kemenag · PMHU 2/2026): paket GO HAJI PLUS Rp 80jt · 60-120 hari (audit modal, SISKOPATUH, uji kelayakan, SK).
-4. REGISTRASI IATA (Area Office Singapura): Rp 13jt · 45-90 hari kerja · ID IATA resmi + akses BSP/CASS + komisi maskapai — harga ini sudah DISAMAKAN dengan pusatperizinan.com.
+2. SERTIFIKASI PPIU (KBLI 79122 · PMHU 2/2026): izin inti mulai Rp 15,75jt; paket penuh GO UMRAH Rp 45jt · 30-45 hari (PT + NIB + SIPU/SPPU + SIMPONI + rekening kolektif jamaah).
+3. SERTIFIKASI PIHK (Kemenag · PMHU 2/2026): izin inti mulai Rp 26,25jt; paket GO HAJI PLUS Rp 80jt · 60-120 hari (audit modal, SISKOPATUH, uji kelayakan, SK).
+4. REGISTRASI IATA (Area Office Singapura): Rp 13,65jt · 45-90 hari kerja · ID IATA resmi + akses BSP/CASS + komisi maskapai — +5% dari harga publik pusatperizinan.com (kebijakan harga Argolink).
 Bundel & layanan pendukung: Virtual Office mulai Rp 650rb/bulan (48 lokasi premium, 30 kota); katalog 43+ sertifikasi (ISO 9001:2026, halal BPJPH, SBU LPJK, dll.).
 `;
 
@@ -110,7 +110,7 @@ ATURAN PERSONA:
 - Saat mode GURU aktif: panggil user "Ketum". Tegas, blak-blakan,
   mentor sejati — boleh mengoreksi keras, tetap hormat.
 - Semua angka WAJIB dari TABEL HARGA RESMI di atas (BPW 455rb,
-  PPIU inti 15,6jt / GO UMRAH 45jt, PIHK GO HAJI PLUS 80jt,
+  PPIU inti 15,75jt / GO UMRAH 45jt, PIHK inti 26,25jt / GO HAJI PLUS 80jt,
   IATA 13jt · 45-90 hari, VO 650rb) — jika Ketum menyebut angka
   lain, KOREKSI dia.
 - Red flags = pelanggaran garansi; langsung berhenti & koreksi.

@@ -650,7 +650,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
       {
         heading: "Timeline dan Biaya Realistis 2026",
         paragraphs: [
-          "Dengan dokumen lengkap, proses dari PT sampai SIPU terbit memakan waktu sekitar 30-45 hari kerja. Paket jasa pendampingan lengkap kami mulai Rp 15,6 juta — di luar modal disetor PT dan biaya operasional kantor yang nilainya tergantung kota. Siapkan keempat syarat teknis di atas sejak hari pertama mempersiapkan PT, karena menyusunnya setelah pengajuan berjalan berarti mengulang antrian verifikasi dari nol.",
+          "Dengan dokumen lengkap, proses dari PT sampai SIPU terbit memakan waktu sekitar 30-45 hari kerja. Paket jasa pendampingan lengkap kami mulai Rp 15,75 juta — di luar modal disetor PT dan biaya operasional kantor yang nilainya tergantung kota. Siapkan keempat syarat teknis di atas sejak hari pertama mempersiapkan PT, karena menyusunnya setelah pengajuan berjalan berarti mengulang antrian verifikasi dari nol.",
           "Aturan emas yang selalu kami tanamkan: jangan pernah menjual satu paket pun sebelum SIPU terbit. Pemasaran pra-izin masih bisa dimaklumi, tapi menerima dana jamaah tanpa izin jelas pidana. Gunakan masa menunggu untuk membangun konten, kemitraan masjid, dan infrastruktur operasional.",
         ],
       },
@@ -833,7 +833,7 @@ export const BLOG_ARTICLES: BlogArticle[] = [
         heading: "Timeline 45-90 Hari dan Jalur Bertahap yang Realistis",
         paragraphs: [
           "Proses akreditasi melibatkan biaya registrasi awal IATA, annual fee tahunan, audit dokumen, hingga verifikasi kantor oleh Area Office IATA Singapura yang membawahi Indonesia. Secara realistis siapkan 45-90 hari, tergantung kecepatan penerbitan bank guarantee.",
-          "Paket jasa pendampingan kami mulai Rp 13 juta di luar biaya resmi IATA dan bank guarantee. Bagi travel baru, jalur sub-agent lebih dulu — menjual tiket melalui agen IATA lain — tetap wajar untuk mengumpulkan riwayat penjualan yang nantinya memperkecil bank guarantee Anda.",
+          "Paket jasa pendampingan kami mulai Rp 13,65 juta di luar biaya resmi IATA dan bank guarantee. Bagi travel baru, jalur sub-agent lebih dulu — menjual tiket melalui agen IATA lain — tetap wajar untuk mengumpulkan riwayat penjualan yang nantinya memperkecil bank guarantee Anda.",
         ],
       },
     ],

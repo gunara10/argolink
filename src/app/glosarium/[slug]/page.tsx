@@ -120,7 +120,7 @@ export default async function GlossaryDetailPage({
           >
             <img src="/logo-icon.png" alt="Logo Argolink" className="h-8 w-8" />
             <span className="text-[15px] font-bold tracking-tight">
-              Arofa<span className="text-primary">hajj</span>
+              Argo<span className="text-primary">link</span>
               
             </span>
           </Link>

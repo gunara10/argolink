@@ -99,11 +99,11 @@ export const CATEGORIES: CatalogCategory[] = [
       {
         code: "R.1",
         name: "PPIU — Penyelenggara Perjalanan Ibadah Umrah",
-        priceFrom: 15_000_000,
-        priceTo: 25_000_000,
+        priceFrom: 15_750_000,
+        priceTo: 26_250_000,
         badge: "FLAGSHIP",
         timeline: "90–120 hari",
-        desc: "Izin dasar yang WAJIB dimiliki sebelum bisa mengajukan PIHK (Haji Khusus). Kami urus dari PT dengan KBLI 79120, SIUP Pariwisata (TDUP) aktif, NIB via OSS, NPWP badan, rekening khusus operasional, registrasi SISKOPATUH, hingga rekomendasi Kanwil Kemenag setempat.",
+        desc: "Izin dasar yang WAJIB dimiliki sebelum bisa mengajukan PIHK (Haji Khusus). Kami urus dari PT dengan KBLI 79122, SIUP Pariwisata (TDUP) aktif, NIB via OSS, NPWP badan, rekening khusus operasional, registrasi SISKOPATUH, hingga rekomendasi Kanwil Kemenag setempat.",
         includes: [
           "Konsultasi mendalam bisnis travel umrah & analisis kelayakan",
           "Pendirian PT (jika belum ada) dengan nama & KBLI tepat",
@@ -122,8 +122,8 @@ export const CATEGORIES: CatalogCategory[] = [
       {
         code: "R.2",
         name: "PIHK — Penyelenggara Ibadah Haji Khusus (Haji Plus)",
-        priceFrom: 25_000_000,
-        priceTo: 40_000_000,
+        priceFrom: 26_250_000,
+        priceTo: 42_000_000,
         badge: "FLAGSHIP",
         timeline: "120–150 hari (setelah PPIU 2 tahun aktif)",
         desc: "Izin paling bernilai untuk travel besar: membuka kuota haji plus di luar kuota reguler dengan harga premium. Syarat intinya PPIU aktif 2 tahun, track record minimal 2.000 jamaah umrah, laporan keuangan auditan 2 tahun, nol keluhan signifikan, dan rekomendasi asosiasi/dewan penasehat.",
@@ -252,7 +252,7 @@ export const CATEGORIES: CatalogCategory[] = [
       },
       {
         q: "Berapa modal minimal untuk bisnis travel umrah yang legal?",
-        a: "Untuk legalitas dasar, paket legalitas perusahaan (R.6) mulai Rp 3,9 juta dan PPIU mulai Rp 19,5 juta, dengan timeline realistis 90–120 hari. Kementerian Agama juga mensyaratkan kantor operasional tetap yang layak — persiapannya kami bahas di sesi konsultasi kelayakan.",
+        a: "Untuk legalitas dasar, paket legalitas perusahaan (R.6) mulai Rp 3,9 juta dan PPIU mulai Rp 15,75 juta, dengan timeline realistis 90–120 hari. Kementerian Agama juga mensyaratkan kantor operasional tetap yang layak — persiapannya kami bahas di sesi konsultasi kelayakan.",
       },
       {
         q: "Apakah izin PPIU/PIHK bisa hangus saat audit Kemenag?",

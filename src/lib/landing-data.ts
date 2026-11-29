@@ -185,7 +185,7 @@ export const SERVICES: ServiceItem[] = [
     title: "Registrasi IATA",
     desc: "Akreditasi IATA untuk terbitkan tiket internasional resmi — standar global, akses BSP & komisi penuh.",
     icon: PlaneTakeoff,
-    price: "Rp 13jt",
+    price: "Rp 13,65jt",
     duration: "45-90 hari",
     features: ["Konsultasi kriteria akreditasi IATA", "Bank guarantee & dokumen keuangan", "Registrasi IATA ID (Accredited/TIDS)", "Panduan BSP, CASS & settlement"],
   },

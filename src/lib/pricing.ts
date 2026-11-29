@@ -343,9 +343,81 @@ export const PACKAGES: PaketLayanan[] = [
   // Permintaan owner: Sertifikasi BPW, PPIU & PIHK harus LIVE dan
   // bisa dipesan langsung dari beranda (tiket produk band zamrud).
   // Harga GO UMRAH & GO HAJI PLUS = daftar resmi PT Arofah Global
-  // Sistem (identitas perusahaan); anchor strike = harga pasar.
-  // IATA mengikuti harga publik pusatperizinan.com: mulai Rp 13jt,
-  // 45-90 hari (disamakan persis sesuai instruksi owner).
+  // Sistem Link (identitas perusahaan); anchor strike = harga pasar.
+  // KEBIJAKAN HARGA v3.1.0 (owner): jasa inti IATA/PPIU/PIHK =
+  // harga publik pusatperizinan.com + 5% → Rp 13,65jt / 15,75jt /
+  // 26,25jt (lihat src/lib/flagship.ts — SSOT halaman unggulan).
+  // IATA baseline: mulai Rp 13jt, 45-90 hari (harga publik
+  // pusatperizinan.com), 45-90 hari (disamakan sesuai instruksi owner).
+  {
+    id: "iata-golite",
+    name: "IATA GoLite — Akreditasi Agen Tiket",
+    tagline: "ID IATA resmi + akses BSP/CASS via skema GoLite tanpa Cash Facility — jalur masuk paling ringan ke industri penerbangan.",
+    price: 13_650_000,
+    strike: 15_750_000,
+    duration: "45-90 hari",
+    category: "sertifikasi",
+    popular: true,
+    features: [
+      "Audit kelayakan: legalitas, keuangan & proyeksi penjualan",
+      "Pembenahan legalitas & laporan keuangan kriteria IATA",
+      "Pendampingan sertifikasi kompetensi personel tiket",
+      "Pengajuan aplikasi ke IATA Area Office Singapura",
+      "Koordinasi audit & follow-up hingga ID IATA aktif",
+      "Orientasi BSP/CASS + SOP penjualan tiket pertama",
+    ],
+    nextSteps: [
+      "Tim mengambil profil usaha & rencana penjualan via WhatsApp",
+      "Audit kelayakan + roadmap: GoLite langsung atau TIDS dulu",
+      "Aplikasi terbang, didampingi sampai ID IATA aktif",
+    ],
+  },
+  {
+    id: "sertifikasi-ppiu",
+    name: "Sertifikasi PPIU — Izin Umrah Kemenag",
+    tagline: "Jasa inti hulu-hilir sampai izin PPIU terbit: PT KBLI 79122, TDUP, NIB OSS, SISKOPATUH, verifikasi Kemenag + training compliance.",
+    price: 15_750_000,
+    strike: 18_250_000,
+    duration: "90-120 hari",
+    category: "sertifikasi",
+    popular: true,
+    features: [
+      "Pendirian PT (jika belum ada) dengan KBLI 79122",
+      "NIB OSS-RBA & TDUP/Sertifikat Standar Efektif",
+      "NPWP Badan & rekening khusus operasional",
+      "Registrasi SISKOPATUH + dokumen komitmen operasional",
+      "Pendampingan verifikasi Kemenag hingga PPIU terbit",
+      "Training guideline operasional & SOP keselamatan jamaah",
+    ],
+    nextSteps: [
+      "Tim mengambil data usaha & profil pembimbing via WhatsApp",
+      "Legalitas dasar jalan, dokumen komitmen disusun tim compliance",
+      "Izin terbit + training operasional & jalur naik ke PIHK",
+    ],
+  },
+  {
+    id: "sertifikasi-pihk",
+    name: "Sertifikasi PIHK — Izin Haji Khusus (Haji Plus)",
+    tagline: "Pendampingan uji kelayakan Ditjen PHU: rekam jejak 2.000 jamaah, laporan auditan, SISKOHAT, sampai SK PIHK terbit.",
+    price: 26_250_000,
+    strike: 30_250_000,
+    duration: "120-150 hari",
+    category: "sertifikasi",
+    popular: true,
+    features: [
+      "Analisis kelayakan & proyeksi revenue PIHK terperinci",
+      "Pembangunan rekam jejak PPIU 2 tahun (jurnal jamaah, audit)",
+      "Koordinasi intensif Kemenag & Ditjen PHU",
+      "Integrasi SISKOHAT + perjanjian jamaah sesuai syariah",
+      "Pendampingan uji kelayakan hingga SK PIHK terbit",
+      "Perkenalan operator haji Saudi + strategi maktab",
+    ],
+    nextSteps: [
+      "Audit kelayakan gratis: skor kesiapan 4 pilar PIHK",
+      "Gap rekam jejak ditutup, permohonan diajukan Ditjen PHU",
+      "SK terbit + operasional pertama didampingi penuh",
+    ],
+  },
   {
     id: "bpw",
     name: "Sertifikasi BPW",

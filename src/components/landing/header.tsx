@@ -315,7 +315,7 @@ export function Header() {
             <img src="/logo-icon.png" alt="Logo Argolink" className="h-9 w-9" />
             <div className="leading-tight">
               <span className="font-display font-semibold text-lg md:text-xl tracking-tight text-foreground">
-                Arofa<em className="text-primary">hajj</em>
+                Argo<em className="text-primary">link</em>
                 
               </span>
               <p className="text-[10px] text-muted-foreground font-medium hidden sm:block">
