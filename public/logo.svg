@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 170">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#148a62"/>
+      <stop offset="1" stop-color="#0a3d2e"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(14,15)">
+    <rect x="0" y="0" width="140" height="140" rx="31" fill="url(#g)"/>
+    <circle cx="55" cy="70" r="25" fill="none" stroke="#e8b942" stroke-width="11"/>
+    <circle cx="85" cy="70" r="25" fill="none" stroke="#f0c75e" stroke-width="11"/>
+    <path d="M74.5 51.5 A 25 25 0 0 1 74.5 88.5" fill="none" stroke="#e8b942" stroke-width="11"/>
+  </g>
+  <text x="182" y="92" font-family="Carlito, 'Plus Jakarta Sans', 'Segoe UI', sans-serif"
+        font-weight="700" font-size="72" fill="#10231c">Argolink</text>
+  <text x="185" y="130" font-family="Carlito, 'Plus Jakarta Sans', 'Segoe UI', sans-serif"
+        font-weight="700" font-size="21" letter-spacing="2" fill="#92742a">PT AROFAH GLOBAL SISTEM LINK</text>
+</svg>
